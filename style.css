@@ -1,0 +1,122 @@
+/* --- Global Reset & Accessibility Base Styles --- */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #1a1a1a;
+    /* High contrast dark gray text on light background */
+}
+
+/* Ensure focus indicators are highly visible when tabbing with a keyboard */
+a:focus,
+button:focus {
+    outline: 3px solid #0056b3;
+    outline-offset: 2px;
+}
+
+/* --- Header & Navigation Layout --- */
+header {
+    background-color: #1a252f;
+    /* Deep dark blue header background */
+    color: #ffffff;
+    /* Crisp white text */
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* Even spacing between navigation items */
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+    background-color: #34495e;
+    /* Subtle highlight when focused or hovered */
+    border-radius: 4px;
+}
+
+/* --- Main Content Layout --- */
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    /* Centers the content on the screen */
+    padding: 0 20px;
+}
+
+section {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    /* Soft visual separation */
+}
+
+section h2 {
+    color: #1a252f;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 5px;
+    margin-top: 0;
+}
+
+/* --- Footer Layout --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1a252f;
+    color: #ffffff;
+    margin-top: 40px;
+}
+
+/* --- Dark Mode Colors --- */
+body.dark-theme {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-theme section {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+body.dark-theme section h2 {
+    color: #3498db;
+    border-bottom: 2px solid #2980b9;
+}
+
+/* --- Theme Toggle Button Styling --- */
+#theme-toggle {
+    background-color: #3498db;
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+#theme-toggle:focus {
+    outline: 3px solid #ffffff;
+}

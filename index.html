@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Mona's Portfolio</h1>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">My Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="" theme-toggle"aria-label="Togle dark mode">Switch Theme</button>button></button>
+    </header>
+
+    <main>
+
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>Hello! I am a web developer focused on building accessible and user-friendly web applications.</p>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">My Skills</h2>
+            <ul>
+                <li>HTML5 & CSS3</li>
+                <li>Accessible Web Design (WCAG)</li>
+                <li>Keyboard Navigation Optimization</li>
+            </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact Me</h2>
+            <p>You can reach me via email at: <a href="mailto:narteymoses610@gmail.com">narteymoses610@gmail.com</a></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Accessible Portfolio. All rights reserved.</p>
+    </footer>
+
+</body>
+<script>
+    const toggleButton = document.getElementById('theme-toggle');
+    toggleButton.addEventListener(çliçk', () => {
+    document.body.classList.toggle('dark-theme');
+});
+</script>
+</script>
+
+</html>
